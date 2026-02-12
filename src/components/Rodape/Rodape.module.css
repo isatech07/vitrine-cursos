@@ -1,0 +1,22 @@
+.footer {
+  margin-top: 80px;
+  padding: 30px 20px;
+  background-color: #360034;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.linha {
+  width: 80%;
+  height: 2px;
+  background: linear-gradient(90deg, #b80037, #9e005c);
+  margin: 0 auto 20px auto;
+  border-radius: 10px;
+}
+
+.footer p {
+  font-size: 14px;
+  opacity: 0.9;
+  letter-spacing: 0.5px;
+}

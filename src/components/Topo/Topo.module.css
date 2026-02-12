@@ -1,0 +1,16 @@
+.header {
+  background-color: #6d0040; /* azul forte */
+  color: white;
+  text-align: center;
+  padding: 20px 20px;
+}
+
+.header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 16px;
+  opacity: 0.9;
+}

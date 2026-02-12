@@ -1,0 +1,82 @@
+.card {
+  background: linear-gradient(145deg, #e6e6e6, #ffffff);
+  border-radius: 18px;
+  padding: 28px;
+  min-height: 240px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  box-shadow: 8px 8px 20px rgba(0, 0, 0, 0.15),-4px -4px 12px rgba(255, 255, 255, 0.7);
+
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 12px 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.emoji {
+  font-size: 28px;
+  background: #680039;
+  color: white;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.nivel {
+  background: #ff2db9;
+  color: white;
+  font-size: 12px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+
+.titulo {
+  margin-top: 18px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+
+.descricao {
+  margin: 15px 0 20px 0;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.5;
+}
+
+
+.botao {
+  background: linear-gradient(90deg, #640064, #a701a7);
+  border: none;
+  padding: 14px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+
+  transition: all 0.3s ease;
+}
+
+
+.botao:hover {
+  background: linear-gradient(90deg, #a025be, #9e0cff);
+  transform: scale(1.03);
+}
